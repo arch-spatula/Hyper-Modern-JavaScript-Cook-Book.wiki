@@ -3,7 +3,7 @@ Welcome to the Hyper-Modern-JavaScript-Cook-Book wiki!
 # 커밋 컨벤션입니다.
 
 ```sh
-type(scope): title
+type(scope): title #이슈번호
 
 - body(3줄 이하 권장)
 ```
